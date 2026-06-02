@@ -1,0 +1,5 @@
+# Node.js static site generation script
+/node_modules/
+
+# Generated HTML file
+/index.html
